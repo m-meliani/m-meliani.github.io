@@ -5,6 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 ### Preprints
+* J. Galkowski, M. Meliani, and E. Spence: For any wavenumber, the Helmholtz FEM matrix is invertible for almost all meshes [[arXiv](https://arxiv.org/abs/2611.22676)]
 * J. Galkowski, M. Meliani, and E. Spence: The $hp$-FEM does not suffer from the pollution effect for piecewise-smooth Helmholtz problems with Gevrey regularity at boundaries [[arXiv](https://arxiv.org/abs/2607.16073)]
 * P. Lehner and M. Meliani: Well-posedness of a first-order formulation for fractionally damped nonlinear acoustics [[arXiv](https://arxiv.org/abs/2606.00899)]
   
